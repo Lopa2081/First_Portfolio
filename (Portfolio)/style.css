@@ -1,0 +1,420 @@
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 10%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background-color: darksalmon;
+}
+.logo{
+    position: relative;
+    font-size: 25px;
+    color: #0f070e;
+    text-decoration: none;
+    font-weight: 600;
+    
+}
+.navbar{
+    display: inline-block;
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+.navbar a:hover{
+    color: #0ef;
+}
+body{
+   
+    background-color: rgba(238, 217, 217, 0.919);
+
+    color: rgb(65, 61, 61);
+    display: inline-block;
+   
+
+}
+h1{
+    font-size: 60px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* margin-left: 10px; */
+    display: inline-block;
+}
+#tt3{
+    border: 2px solid rgb(141, 136, 117);
+    border: 1;
+    position: relative;
+    left: 300px;
+    height: 300px;
+    width: 800px;
+    background-color: rgb(226, 214, 214);
+}
+ 
+
+th{
+ position: relative;
+ left: 200px;
+color: #282323;
+
+
+}
+#tt2{
+    border: 1px solid rgb(141, 136, 117);
+    text-align: left;
+}
+span{
+    color: rgba(193, 12, 61, 0.983);
+}
+#parentdiv{
+    height: 800px;
+    width: 1500px;
+    background-size: 1500px;
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 70px;
+    width: 100%;
+    padding: 30px 10%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background-color: rgba(193, 160, 160, 0.843); 
+}
+
+#information{
+    font-size: 30px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 110px;
+     /* border-right: 2px solid red; */
+    display: inline-block;
+    text-decoration: none;
+    position: relative;
+    left: 50px;
+    top: 200px;
+    height: 230px;
+    
+}
+#nus{
+    font-size: 50px;
+}
+#lopu{
+    height: 440px;
+    width: 400px;
+    border: 5px solid rgb(186, 136, 136);
+    border-radius: 50%;
+    position: relative;
+    left: 850px;
+    bottom: 130px;
+    
+    
+}
+#portfolio{
+    position: relative;
+    right: 100px;
+    top: 5px;
+    font-size: 35px;
+}
+#Hm,#Bo,#Re,#Sk,#cco,#mw{
+    position: relative;
+    top: 10px;
+    font-size: 20px;
+    left: 100px;
+    color: rgb(91, 6, 36);
+    text-decoration: none;
+}
+h3{
+    color: rgb(59, 55, 53);
+}
+#bio{
+    text-align: center;
+    background-color: rgb(234, 200, 200);
+    font-size: 30px;
+    background-size: 1500px;
+    height: 670px;
+    width: 1350px;
+   
+    
+}
+#bioymm{
+    text-align: center;
+    font-size: 20px;
+    
+}
+#bioborder{
+    background-color: rgb(242, 218, 218);
+    background-size: 100%;
+    border: 3px solid rgb(180, 131, 131);
+    border-radius: 8px;
+    height: 280px;
+    width: 1000px;
+    position: relative;
+    bottom: 10px;
+    left: 200px;
+    top: 30px;
+    
+}
+#falseinfo{
+    text-align: center;
+    font-size: 30px;
+    color: indianred;
+    background-color: rgb(252, 217, 224);
+}
+ #bioinfo{
+    position: relative;
+    top: 20px;
+    left: 5px;
+    right: 300px;
+    bottom: 10px;
+    font-size: 25px;
+    text-align: left;
+ }
+ #bioinfo2{
+    position: relative;
+    left: 300px;
+    bottom: 100px;
+    font-size: 25px;
+    text-align: center;
+ }
+section.resume{
+    background: var(--light);
+    background-size: cover ;
+    background-color: rgba(193, 160, 160, 0.843):    
+}
+section.resume h1 span {
+    margin-bottom: 0.9rem;
+    font-size: 1.2rem;
+    color: var(--primary);
+    left: 100px;
+    text-align: center;
+    font-size: 40px;
+    margin-left: 20px;
+}
+.school-info {
+    color: var(--secondary);
+    font-size: 20px;
+    margin: 0 auto;
+    padding-bottom: 1rem;
+    margin-left: 200px;
+}
+section.resume .card-wrapper{
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    grid-gap: 2rem;
+    padding-top: -20px;
+    padding-bottom: 3rem;
+    align-items: center;
+    margin-left: 15rem;
+    margin-right: 2rem;
+    height: 50%;
+
+}
+section.resume .card-wrapper .card{
+    background: rgb(222, 173, 178);
+    border: 1px solid black;
+    padding: 30px;
+    padding-bottom: 3rem;
+    position: relative;
+    text-align: center;
+
+    
+}
+section.resume .card-wrapper .card span{
+    font-size: 1rem;
+}
+
+
+section.resume .card-wrapper .card:hover{
+    background: #898989;
+}
+
+
+section.skills{
+    background: rgb(229, 207, 218);
+}
+section.skills .card-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 2rem;
+    grid-row-gap: 4rem;
+    padding-top: 2rem;
+    margin-left: 12rem;
+    
+}
+section.skills .card-wrapper .card{
+    background: rgb(176, 121, 140);
+    position: relative;
+    padding:2rem 3rem;
+    padding-top: 4rem;
+   
+    text-align: center;
+    transition: all 0.3s ease;
+}
+section.skills p{
+   color:#000000;
+   font-size:1.2rem ;
+   
+}
+section.skills .card-wrapper .card img{
+   position: absolute;
+   top:-2.5rem;
+   left:50%;
+   transform: translateX(-50%);
+   height: 100px;
+   width: 60px;
+}
+section.skills .card-wrapper .card h2{
+   font-weight: 200;
+   font-size: 1.3rem;
+   margin-bottom: 0.5rem;
+   text-align: center;
+}
+section.skills .card-wrapper .card h3 {
+    font-weight: 50;
+    font-size: 0.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    margin-left: 30px;
+}
+section.skills .card-wrapper .card p{
+    color: var(--dark);
+    line-height: 1.5;
+    font-size: 0.9rem;
+}
+/* section.skills .card-wrapper .card:hover{
+    background: var(--primary);
+} */
+section.skills .card-wrapper .card:hover h2,section.skills .card-wrapper .card:hover p{
+    color: var(--pure);
+}
+
+.section-heading{
+    color: #393439;
+    font-size: 35px;
+    margin-left: 200px;
+    margin-bottom: 1rem;
+    line-height: 0.5;
+}
+
+
+.container {
+
+    max-width: 1150px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+tr{
+    height: 20px;
+    width: 200px;
+}
+#ft{
+    background-color: white;
+    font-size: 30px;
+    height: 200px;
+}    
+#footer-links{
+    margin-left: 500px;
+}
+#footer-terms{
+    margin-left: 525px;
+}
+#footer-copy{
+    margin-left: 570px;
+}
+#pew{
+    height: 40px;
+    width: 40px;
+    /* margin-left: 100px; */
+    position: relative;
+    margin-top: 40px;
+   
+    }
+
+#pro1{
+        height: 250px;
+        width: 200px;
+        border: none;
+        border-radius: 50%;
+        margin: 60px;
+        
+ }
+ #tt1{
+    font-size: 15px;
+    position: relative;
+    bottom: 40px;
+ }
+ #project{
+    position: relative;
+    right: 80px;
+    bottom: 70px;
+    
+ }
+ #pew{
+    position: relative;
+    right: 300px;
+ }
+ #footer-copy{
+    position: relative;
+    right: 300px;
+ }
+ #footer-term{
+    position: relative;
+    right: 1000px;
+ }
+ #footer-links{
+    position: relative;
+    right: 300px;
+ }
+ #inputBox1{
+    margin-left: 70px;
+    }
+    #inputBox3{
+        margin-left: 175px;
+    }
+    #inputBox4{
+        margin-left: 110px;
+    }
+    #contact{
+        position: relative;
+        right: 200px;
+        bottom: 0px;
+        background-color: rgb(213, 190, 199);
+        height: 500px;
+        width: 1550px;
+    }
+    input[type=text]
+    {
+        /* display: inline block; */
+        width: 400px;
+        padding: auto;
+        margin: 10px;
+        height: 100px;
+        margin-right: 100px;
+
+    }
+    #comment{
+        text-align:initial;
+        position: relative;
+        top: 100%;
+        font-size: 20px;
+
+    }
